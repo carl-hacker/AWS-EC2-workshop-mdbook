@@ -1,0 +1,13 @@
+[book]
+title = "AWS EC2 Workshop: Host a Discord Bot"
+description = "Deploy a Python Discord bot on Amazon Linux 2023, from launch to cleanup."
+language = "en"
+src = "src"
+
+[build]
+build-dir = "book"
+create-missing = false
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
